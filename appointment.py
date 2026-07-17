@@ -1,5 +1,10 @@
-# Hospital Appointment Booking System
-def main():
+# Hospital Appointment Booking System Base
+def welcome_message():
     print("Welcome to the Hospital Appointment Booking System")
 
-main()
+def register_patient():
+    print("--- Patient Registration Module ---")
+    print("Patient details saved successfully!")
+
+welcome_message()
+register_patient()
