@@ -8,3 +8,6 @@ def register_patient():
 
 welcome_message()
 register_patient()
+# Code from main branch
+def main_function():
+    print("Main branch version")
