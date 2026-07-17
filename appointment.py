@@ -8,6 +8,13 @@ def register_patient():
 
 welcome_message()
 register_patient()
+<<<<<<< HEAD
 # Code from main branch
 def main_function():
     print("Main branch version")
+=======
+# Code from conflict branch
+def branch_function():
+    print("Conflict branch version")
+ 
+>>>>>>> conflict-branch
